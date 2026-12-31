@@ -109,7 +109,7 @@ h1 em, h2 em { color: var(--blue); font-style: normal; }
 .section-heading .eyebrow { justify-content: center; }
 .section-heading h2, .about-copy h2, .contact-copy h2, .faq-intro h2 { margin-bottom: 15px; color: var(--navy); font-size: clamp(32px, 4vw, 46px); line-height: 1.13; letter-spacing: -.045em; }
 .section-heading > p:last-child { max-width: 650px; margin: 0 auto; color: var(--muted); font-size: 15px; line-height: 1.8; }
-.service-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 17px; }
+.service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 17px; }
 .service-card { min-height: 240px; padding: 25px 22px; border: 1px solid var(--line); border-radius: 13px; background: #fff; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
 .service-card:hover { transform: translateY(-4px); border-color: #c2d8ea; box-shadow: var(--shadow); }
 .service-icon { display: grid; place-items: center; width: 43px; height: 43px; margin-bottom: 20px; border-radius: 12px; color: var(--blue); background: var(--blue-light); font-size: 20px; font-weight: 800; }
